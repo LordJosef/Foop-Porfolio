@@ -1,4 +1,4 @@
-# Lord Josef Alexandroz A. Prias:: FOOP Portfolio
+# Lord Josef Alexandroz A. Prias: FOOP Portfolio
 
 Im a grade 12 Pre-CS Student who enjoys games a lot and wants learns how they are made i love learning the ways of how games are made and the process and journey of making each idea into something  fun yet complex
 
