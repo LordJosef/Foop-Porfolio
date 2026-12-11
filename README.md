@@ -36,11 +36,8 @@ Hello, so I'm Lord Josef Alexandroz A. Prias and I'm 17 years old. Some things a
 ### Before and after
 So, before this strand, I was already very intrigued by the thought of coding, as how these texts in a certain combination can become like a game. I was always intrigued of the fact, and getting into it, it's very complex yet fun at the same time because It's not just about how much code you know or how much you memorize code. It's more so like a puzzle like picking and choosing which codes can come together to solve your problem. And I actually doubted myself a lot because I'm someone who is very prone to chasing fun, and when I have to sit down and just write code, it gets pretty boring. Yet, after this, I know that it takes work, yet the overall result does make it all the while worth it. 
 
-### The program I'm proudest of
-My proudest project is Performance Task 1: Build a System for a Real User. Collaborating with my group made the process enjoyable, and tailoring the system to our own design gave me a deeper grasp of how classroom concepts work in practice. It was the first time coding felt less like a class requirement and more like building something meaningful for a real user.
-
-### The program that almost made me give up
-Working through lessons on methods, arrays, classes, objects, and inheritance nearly pushed me to give up. Combining all of those concepts with if-else logic left me completely tangled up, it forced me to think so deeply that it literally gave me a headache. Still, pushing through that confusion taught me how to slow down and trace my code step by step.
+### The program that almost made me give up but I'm proudest of
+I'd say the program I'm most proud of and the program that almost made me give up is not necessarily one program, but nearly all the programs, basically all the VPLs, as learning each thing and sitting down and typing each line of code and understanding each one, and each one is different than the other and you have to understand a different type of thing again and again and again, and constantly typing and typing really is hard and really takes a lot out of you. But that's also why those are the things that I am most proud of because though it was very annoying and tiring, seeing it actually  finally work after all of it really makes me proud of it.
 
 ---
 
