@@ -51,7 +51,7 @@ I'd say the program I'm most proud of and the program that almost made me give u
 ### Topic 2: Control Structures
 - *What I learned:* I learned how to actually control the flow of a program using conditional statements like if-else, if-else if-else, and switch, along with loops like for, while, and do-while, plus nested loops and break and continue statements. It's pretty cool seeing how you can pick and choose these pieces to guide how the code runs. 
 - *What was hard, and what helped:* Control Structures Proper was definitely the hardest part for me, mostly because keeping track of all the if and else conditions felt pretty confusing at first. Sitting down and breaking the conditions down step by step helped me finally solve the logic puzzle, and finishing the Library Fine Checker VPL activity ended up being one of the programs I'm proudest of. 
-- *My best program here:* [PE Workout Counter  - Prias.java](<02-Control-Structures/2 Nested Loops, break and continue/PE Workout Counter/Prias.java>)
+- *My best program here:* [PE Workout Counter  - Prias.java](<02-Control-Structures/Nested Loops, break and continue/PE Workout Counter/Prias.java>)
 
 ### Topic 3: Methods and Arrays
 - *What I learned:* I learned how to break programs down into reusable blocks using methods, pass data around with method parameters, store collections of values in arrays, and use basic array algorithms. It really feels like putting puzzle pieces together, seeing how all these different blocks can come together to solve a problem cleanly. 
